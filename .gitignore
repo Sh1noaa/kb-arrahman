@@ -4,7 +4,10 @@ dist-server/
 /data/
 /uploads/
 .env
-.env.local
+.env.*
+!.env.example
+**/.htaccess
+*.zip
 .playwright-mcp/
 .vercel/
 public/images/stickers/
